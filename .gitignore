@@ -1,0 +1,7 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+.venv/
+report.json
+.pytest_cache/
+EOT
